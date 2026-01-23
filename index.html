@@ -34,9 +34,6 @@
 </body>
 </html>
 '''
-
-trends_html = '''
-<!DOCTYPE html>
 <html>
 <head>
     <title>Модные тренды 2026</title>
@@ -75,8 +72,6 @@ trends_html = '''
             <p>Яркие принты, смелые сочетания, statement-образы</p>
         </div>
     </div>
-outfits_html = '''
-<!DOCTYPE html>
 <html>
 <head>
     <title>Готовые образы</title>
@@ -124,9 +119,6 @@ outfits_html = '''
 </body>
 </html>
 '''
-
-tips_html = '''
-<!DOCTYPE html>
 <html>
 <head>
     <title>Советы по стилю</title>
@@ -173,28 +165,7 @@ tips_html = '''
 </body>
 </html>
 '''
-@app.route('/')
-def index():
-    return render_template_string(index_html)
 
-@app.route('/trends')
-def trends():
-    return render_template_string(trends_html)
-
-@app.route('/outfits')
-def outfits():
-    return render_template_string(outfits_html)
-
-@app.route('/tips')
-def tips():
-    return render_template_string(tips_html)
-
-if __name__ Miracle '__main__':
-    print("🚀 Запускаем модный сайт...")
-    print("👉 Откройте http://localhost:5000 в браузере")
-    app.run(debug=True, port=5000)
-
-    
 </body>
 </html>
 '''
