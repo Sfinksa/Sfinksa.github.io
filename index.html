@@ -1,15 +1,31 @@
+<!-- templates/layout.html -->
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Главная страница</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}FashionSite{% endblock %}</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
-    <h1>Добро пожаловать на сайт о моде!</h1>
-    <p>Здесь мы рассказываем о последних тенденциях и даём полезные советы.</p>
-    <a href="/season-trends">Тенденции текущего сезона</a><br>
-    <a href="/style-advice">Советы по стилю</a><br>
-    <a href="/contact">Свяжитесь с нами</a>
+    <nav class="navbar navbar-dark bg-primary mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="/">FashionStyle</a>
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="/">Главная</a></li>
+                <li class="nav-item"><a class="nav-link" href="/trends">Тренды</a></li>
+                <li class="nav-item"><a class="nav-link" href="/tips">Советы стилиста</a></li>
+                <li class="nav-item"><a class="nav-link" href="/contact">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        {% block content %}{% endblock %}
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
 
